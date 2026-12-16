@@ -61,7 +61,7 @@ body {
 
 /* Contenedor principal tipo App (Mobile First) */
 .pasaporte-container {
-    max-width: 960px; // Ancho máximo en escritorio
+    max-width: 1050px; // Ancho máximo en escritorio
     min-height: 100vh;
     height: auto;
     margin: 0 auto;
@@ -163,7 +163,7 @@ header {
     left: 50%;
     transform: translateX(-50%);
     width: 100%;
-    max-width: 960px;
+    max-width: 1050px;
     height: 75px;
     background-color: @wm;
     display: flex;
@@ -577,6 +577,17 @@ header {
         }
         100% {
             transform: translateX(0);
+        }
+    }
+
+    .jia-logos {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        margin: 20px auto 0px;
+
+        img {
+            width: 25%;
         }
     }
 }

@@ -26,7 +26,7 @@ body main {
 }
 /* Contenedor principal tipo App (Mobile First) */
 .pasaporte-container {
-  max-width: 960px;
+  max-width: 1050px;
   min-height: 100vh;
   height: auto;
   margin: 0 auto;
@@ -101,7 +101,7 @@ header {
   left: 50%;
   transform: translateX(-50%);
   width: 100%;
-  max-width: 960px;
+  max-width: 1050px;
   height: 75px;
   background-color: #0053E2;
   display: flex;
@@ -431,6 +431,15 @@ header {
   100% {
     transform: translateX(0);
   }
+}
+.marcas .jia-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  margin: 20px auto 0px;
+}
+.marcas .jia-logos img {
+  width: 25%;
 }
 .premio {
   padding: 100px 0;

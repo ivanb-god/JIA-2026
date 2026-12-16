@@ -61,7 +61,7 @@ nav .navbar-brand img {
   overflow-y: auto;
   height: 75vh;
 }
-@media (max-width: 768px) {
+@media (max-width: 767px) {
   .lista {
     overflow-y: auto;
     height: 37vh;
@@ -377,7 +377,47 @@ nav .navbar-brand img {
 .owl-dots button.owl-dot span:focus {
   outline: none;
 }
-@media (max-width: 768px) {
+@media (min-width: 768px) and (max-width: 1050px) and (orientation: portrait) {
+  .contenedor-svg {
+    padding: 10px;
+  }
+  .contenedor-svg svg {
+    min-height: 54vh;
+  }
+  .lista {
+    height: calc(35vh - 0px);
+    margin: 0vh 0 0 0px;
+    border-radius: 30px;
+    overflow-y: auto;
+  }
+  .lista #listaLocales {
+    display: flex;
+    flex-flow: wrap;
+    height: auto;
+  }
+  .lista #listaLocales .item-local {
+    width: 50%;
+    width: 25%;
+  }
+  div#listaLocales2 {
+    display: flex;
+    flex-flow: wrap;
+  }
+  div#listaLocales2 .item-local {
+    width: 50%;
+  }
+  .contenido {
+    flex-direction: column;
+  }
+  .contenido .info,
+  .contenido .imagen {
+    width: 100%;
+  }
+  .contenido iframe {
+    height: 220px;
+  }
+}
+@media (max-width: 767px) {
   .contenedor-svg {
     padding: 10px;
   }
@@ -386,7 +426,7 @@ nav .navbar-brand img {
   }
   .lista {
     height: calc(65vh - 150px);
-    margin: 2vh 0 0 0px;
+    margin: 0vh 0 0 0px;
     border-radius: 30px;
   }
   div#listaLocales {
