@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es_MX">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pasaporte | JIA</title>
+
+    <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"> -->
+
+    <!-- favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/fv.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/fv.svg">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/fv.svg">
+
+    <!-- bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+
+    <!-- iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- animate -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/animatecss/3.5.2/animate.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+    <!-- funtes -->
+
+
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/maps.css">
+</head>
+
+<body class="bg-light-">
+
+    <div class="pasaporte-container">
+
+
+
+        <div class="contenido-pass">
+
+
+
+            <!-- Buscador Superior -->
+            <div class="search-box-pill">
+                <!-- <input type="text" id="buscarLocal" placeholder="BUSCAR TIENDA" autocomplete="off"> -->
+                <div class="text">
+                    <h4>Visita estos <b>marcas</b> y participa por un premio</h4>
+                    <p>Cada marca tiene una actividad</p>
+                </div>
+                <div class="search">
+                    <span><img src="assets/maps/Search.png" alt=""></span>
+                    <input type="text" id="buscarLocal" placeholder=" Buscar tienda...">
+                </div>
+
+            </div>
+
+
+            <!-- Indicador de Sellos y Progreso Normal -->
+            <div id="cardProgresoNormal" class="progreso-card">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                    <span class="label-sellos">Sellos</span>
+                    <span class="conteo-sellos">0 / 0</span>
+                </div>
+                <div class="progress-bar-container">
+                    <div class="progress-bar-fill"></div>
+                </div>
+            </div>
+
+            <!-- Tarjeta Progreso Completo (Se muestra automáticamente al llegar al 100%) -->
+            <div id="cardPasaporteCompleto" class="progreso-card" style="display: none;">
+                <div class="text-center mb-3">
+                    <div class="fw-bold" style="font-size: 12px;">FELICIDADES POR CUMPLIR</div>
+                    <h5 class="fw-bold text-warning mb-2">TU PASAPORTE</h5>
+                    <p class="mb-2" style="font-size: 13px; line-height: 1.2;">Ahora pasa a
+                        ................................ para recibir tu premio</p>
+                    <div class="fw-bold" style="font-size: 13px;">TE ESPERAMOS EL PROXIMO AÑO</div>
+                </div>
+
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                    <span class="label-sellos">Sellos</span>
+                    <span class="conteo-sellos">0 / 0</span>
+                </div>
+                <div class="progress-bar-container">
+                    <div class="progress-bar-fill"></div>
+                </div>
+            </div>
+
+            <!-- Grid de Tarjetas (2 columnas como en la imagen) -->
+            <div id="gridPasaporte" class="grid-pasaporte"></div>
+        </div>
+
+
+        <!-- Modal de Información -->
+        <div id="modal" class="modal-tienda">
+            <div class="modal-dialog-custom">
+                <span class="cerrar">&times;</span>
+                <div id="contenido"></div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Barra de Navegación Inferior (Footer Fijo) -->
+    <nav class="bottom-nav menu-">
+        <a href="index.html" class="nav-item">
+            <img src="assets/nav/home.svg" alt="Inicio">
+            <span>INICIO</span>
+        </a>
+        <a href="pasaporte.html" class="nav-item active">
+            <img src="assets/nav/pass.svg" alt="Pasaporte">
+            <span>PASAPORTE</span>
+        </a>
+        <div class="nav-center-qr">
+            <div class="qr-btn">
+                <img src="assets/nav/codigo.svg" alt="Codigo">
+            </div>
+        </div>
+
+        <a href="mapa.html" class="nav-item">
+            <img src="assets/nav/map.svg" alt="Mapa">
+            <span>MAPA</span>
+        </a>
+        <a href="cuenta.html" class="nav-item">
+            <img src="assets/nav/person.svg" alt="Cuenta">
+            <span>CUENTA</span>
+        </a>
+    </nav>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/v4.js"></script>
+
+</body>
+
+</html>
