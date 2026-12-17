@@ -13,7 +13,6 @@
   font-size: 16px;
 }
 body {
-  background-color: #f0f5ff;
   font-family: 'Everyday Sans Web', "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 body main {
@@ -109,6 +108,8 @@ header {
   align-items: center;
   padding: 8px 0;
   z-index: 1000;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
 }
 .bottom-nav .nav-item {
   color: #fff;
